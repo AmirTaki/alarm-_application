@@ -6,3 +6,7 @@ const setAlarm = document.getElementById("set")
 
 let  alarmsArray = [];
 let alarmSound = new Audio ('./')
+
+let initialHour = 0;
+let initialMinute = 0;
+let alarmIndex = 0
