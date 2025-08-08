@@ -39,4 +39,10 @@ const displayTimer = () => {
         appendZero(date.getSeconds()),
     ]
     timerRef.innerHTML = `${hours}:${minutes}:${seconds}`;
+
+    alarmsArray.forEach((alarm, index) => {
+        if(alarm.isActive){
+            if()
+        }
+    })
 }
