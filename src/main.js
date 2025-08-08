@@ -102,4 +102,8 @@ setAlarm.addEventListener("click", () => {
     alarmObj.alarmHour = hourInput.value;
     alarmObj.alarmMinute = minuteInput.value;
     alarmObj.isActive = false;
+    alarmsArray.push(alarmObj);
+    createAlarm(alarmObj);
+    hourInput.value = appendZero(initialHour)
+    minuteInput.value = appendZero(initialMinute)
 })
