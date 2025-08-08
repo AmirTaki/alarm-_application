@@ -86,4 +86,9 @@ const createAlarm = (alarmObj) => {
             stopAlarm(e)
         }
     })
+    alarmDiv.appendChild(checkBox);
+    let deleteButton = document.createElement("button");
+    deleteButton.innerHTML = `<i class="fa-solid fa-trash-can"></i>`;
+    
+    
 }
