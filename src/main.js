@@ -9,4 +9,6 @@ let alarmSound = new Audio ('./')
 
 let initialHour = 0;
 let initialMinute = 0;
-let alarmIndex = 0
+let alarmIndex = 0;
+
+const appendZero = (value) => (  value < 10 ? "0" + value : value)
