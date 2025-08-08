@@ -62,3 +62,7 @@ const inputCheck = (inputValue) => {
 hourInput.addEventListener("input", () => {
     hourInput.value = inputCheck(hourInput.value);
 })
+
+minuteInput.addEventListener("input", () => {
+    minuteInput.value = inputCheck(minuteInput.value)
+})
