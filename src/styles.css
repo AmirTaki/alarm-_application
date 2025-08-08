@@ -63,3 +63,14 @@ body {
   border-bottom: 1px solid #898f9b;
   padding-bottom: 0.6em;
 }
+
+.alarm input[type="checkbox"] {
+  appearance: none;
+  height: 2em;
+  width: 3.75em;
+  background-color: #e2e2ec;
+  border-radius: 1.25em;
+  position: relative;
+  cursor: pointer;
+  outline: none;
+}
