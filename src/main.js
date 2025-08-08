@@ -49,3 +49,10 @@ const displayTimer = () => {
         }
     })
 }
+
+const inputCheck = (inputValue) => {
+    inputValue = parseInt(inputValue);
+    if(inputValue < 10){
+        inputValue = appendZero(inputValue)
+    }
+}
