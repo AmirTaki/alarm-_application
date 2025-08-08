@@ -28,4 +28,5 @@ const searchObject = (parameter, value) => {
 
         }
     })
+    return [exists, alarmObject, objIndex];
 }
