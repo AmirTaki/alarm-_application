@@ -93,5 +93,10 @@ const createAlarm = (alarmObj) => {
     deleteButton.addEventListener("click", (e) => deleteAlarm(e)) ;
     alarmDiv.appendChild(deleteButton);
     activeAlarms.appendChild(alarmDiv)
-    
 }
+
+setAlarm.addEventListener("click", () => {
+    alarmIndex += 1;
+    let alarmObj = {};
+    alarmObj.id = `${alarmIndex}_${hourInput.value}_${minuteInput.value}`;
+})
