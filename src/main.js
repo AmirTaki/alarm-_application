@@ -71,4 +71,7 @@ minuteInput.addEventListener("input", () => {
 const createAlarm = (alarmObj) => {
     const {id, alarmHour, alarmMinute} = alarmObj;
     let alarmDiv  = document.createElement("div");
+    alarmDiv.classList.add("alarm");
+    alarmDiv.setAttribute("data-id", id);
+    alarmDiv.innerHTML = `<span>${alarmHour}: ${alarmMinute}</span>`
 }
