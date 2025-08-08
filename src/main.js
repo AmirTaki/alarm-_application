@@ -34,6 +34,8 @@ const searchObject = (parameter, value) => {
 const displayTimer = () => {
     let date = new Date ();
     let [hours, minutes, seconds] = [
-        
+        appendZero(date.getHours()),
+        appendZero(date.getMinutes()),
+        appendZero(date.getSeconds()),
     ]
 }
