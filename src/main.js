@@ -17,4 +17,11 @@ const searchObject = (parameter, value) => {
     let alarmObject;
     let objIndex;
     let exists = false;
+
+
+    alarmsArray.forEach((alarm, index) => {
+        if (alarm[parameter] == value){
+            
+        }
+    })
 }
