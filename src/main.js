@@ -128,4 +128,8 @@ const stopAlarm = (e) => {
 const deleteAlarm = (e) => {
     let searchId = e.target.parentElement.getAttribute("data-id");
     let [exists, obj, index] = searchObject("id", searchId);
+    if(exists){
+        e.target.parentElement.parentElement.remove();
+        alarmsArray.splice(index, 1)
+    }
 }
