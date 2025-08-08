@@ -133,3 +133,14 @@ const deleteAlarm = (e) => {
         alarmsArray.splice(index, 1)
     }
 }
+
+window.onload = () => {
+    setInterval(() => {
+        
+    }, displayTimer);
+
+    initialHour = 0;
+    initialMinute = 0;
+    alarmIndex = 0;
+    
+}
