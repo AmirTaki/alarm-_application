@@ -73,5 +73,17 @@ const createAlarm = (alarmObj) => {
     let alarmDiv  = document.createElement("div");
     alarmDiv.classList.add("alarm");
     alarmDiv.setAttribute("data-id", id);
-    alarmDiv.innerHTML = `<span>${alarmHour}: ${alarmMinute}</span>`
+    alarmDiv.innerHTML = `<span>${alarmHour}: ${alarmMinute}</span>`;
+
+
+    let checkBox = document.createElement("input");
+    checkBox.setAttribute("type", "checkbox");
+    checkBox.addEventListener("click", (e) => {
+        if(e.target.checked){
+            startAlarm(e);
+        }
+        else {
+            stopAlarm(e)
+        }
+    })
 }
