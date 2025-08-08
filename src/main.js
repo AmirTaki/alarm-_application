@@ -1,2 +1,5 @@
 const timerRef = document.querySelector("timer-display")
-const hourInput = document.querySelector("hourInput")
+const hourInput = document.getElementById("hourInput")
+const minuteInput = document.getElementById("minuteInput")
+const activeAlarms = document.querySelector("activeAlarms")
+const setAlarm = document.getElementById("set")
