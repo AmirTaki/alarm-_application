@@ -55,4 +55,10 @@ const inputCheck = (inputValue) => {
     if(inputValue < 10){
         inputValue = appendZero(inputValue)
     }
+    return inputValue;
 }
+
+
+hourInput.addEventListener("input", () => {
+    hourInput.value = inputCheck(hourInput.value);
+})
