@@ -43,7 +43,8 @@ const displayTimer = () => {
     alarmsArray.forEach((alarm, index) => {
         if(alarm.isActive){
             if(`${alarm.alarmHour}:${alarm.alarmMinute}` === `${hours}:${minutes}`){
-                
+                alarmSound.play();
+                alarmSound.loop = true
             }
         }
     })
