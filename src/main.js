@@ -7,7 +7,7 @@ const setAlarm = document.getElementById("set");
 
 let alarmsArray = [];
 
-let alarmSound = new Audio("./sounds/riddle\ wak\ up.mp3");
+let alarmSound = new Audio("./sounds/ring.mp3");
 let initialHour = 0,
   initialMinute = 0,
   alarmIndex = 0;
