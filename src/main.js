@@ -30,3 +30,10 @@ const searchObject = (parameter, value) => {
     })
     return [exists, alarmObject, objIndex];
 }
+
+const displayTimer = () => {
+    let date = new Date ();
+    let [hours, minutes, seconds] = [
+        
+    ]
+}
