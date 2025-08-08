@@ -66,3 +66,9 @@ hourInput.addEventListener("input", () => {
 minuteInput.addEventListener("input", () => {
     minuteInput.value = inputCheck(minuteInput.value)
 })
+
+
+const createAlarm = (alarmObj) => {
+    const {id, alarmHour, alarmMinute} = alarmObj;
+    let alarmDiv  = document.createElement("div");
+}
