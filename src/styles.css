@@ -27,3 +27,11 @@ body {
   text-align: center;
   font-family: "Roboto Mono", monospace;
 }
+
+.inputs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  margin-top: 2em;
+}
