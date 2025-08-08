@@ -5,7 +5,7 @@ const activeAlarms = document.querySelector("activeAlarms")
 const setAlarm = document.getElementById("set")
 
 let  alarmsArray = [];
-let alarmSound = new Audio ('./')
+let alarmSound = new Audio ("./sounds/riddle\ wak\ up.mp3")
 
 let initialHour = 0;
 let initialMinute = 0;
