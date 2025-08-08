@@ -99,4 +99,7 @@ setAlarm.addEventListener("click", () => {
     alarmIndex += 1;
     let alarmObj = {};
     alarmObj.id = `${alarmIndex}_${hourInput.value}_${minuteInput.value}`;
+    alarmObj.alarmHour = hourInput.value;
+    alarmObj.alarmMinute = minuteInput.value;
+    alarmObj.isActive = false;
 })
