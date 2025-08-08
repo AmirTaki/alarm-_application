@@ -84,3 +84,11 @@ body {
   top: 0.25em;
   left: 0.25em;
 }
+
+.alarm input[type="checkbox"]:checked {
+  background-color: #d2e2ff;
+}
+.alarm input[type="checkbox"]:checked:before {
+  background-color: #377dff;
+  left: 2em;
+}
