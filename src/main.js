@@ -12,3 +12,9 @@ let initialMinute = 0;
 let alarmIndex = 0;
 
 const appendZero = (value) => (  value < 10 ? "0" + value : value)
+
+const searchObject = (parameter, value) => {
+    let alarmObject;
+    let objIndex;
+    let exists = false;
+}
