@@ -92,3 +92,11 @@ body {
   background-color: #377dff;
   left: 2em;
 }
+
+.deleteButton {
+  background-color: transparent;
+  font-size: 1.5em;
+  color: #377dff;
+  border: none;
+  cursor: pointer;
+}
