@@ -38,4 +38,5 @@ const displayTimer = () => {
         appendZero(date.getMinutes()),
         appendZero(date.getSeconds()),
     ]
+    timerRef.innerHTML = `${hours}:${minutes}:${seconds}`;
 }
